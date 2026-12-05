@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.claude/
+*.log
+__pycache__/
+# simulation caches are never served (see sim/README.md)
+_cache/
+*.npy

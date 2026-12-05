@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Instrument Serif', 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #1f1a16;
+  --color-ink-soft: #4b433b;
+  --color-mute: #8a8178;
+  --color-hair: rgba(31, 26, 22, 0.16);
+  --color-paper: #f6f2ec;
+  --color-wall: #d8d0c4;
+  --color-pist: #b8c77a;
+  --color-pist-deep: #7f9a3a;
+  --color-espresso: #3b2416;
+}
+
+html,
+body,
+#root {
+  background: #d4ccc0;
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+::selection {
+  background: #b8c77a;
+  color: #1f1a16;
+}
+
+/* Hide native scrollbar: the header's progress rail is the scrollbar. */
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hairline {
+  stroke: rgba(31, 26, 22, 0.35);
+  stroke-width: 1;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.glass-card {
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(14px) saturate(1.1);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.7) inset,
+    0 30px 60px -30px rgba(60, 40, 20, 0.35),
+    0 8px 20px -12px rgba(60, 40, 20, 0.2);
+}
+
+/* Receipt perforation */
+.receipt-edge {
+  -webkit-mask: radial-gradient(circle 4px at 6px 0, transparent 98%, #000) -6px 0 / 12px 100% repeat-x;
+  mask: radial-gradient(circle 4px at 6px 0, transparent 98%, #000) -6px 0 / 12px 100% repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
