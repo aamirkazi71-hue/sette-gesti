@@ -1,5 +1,7 @@
 # Sette Gesti: Caffè Atelier N°07
 
+**Live:** https://aamirkazi71-hue.github.io/sette-gesti/ (deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`)
+
 A full-viewport WebGL rebuild of the "seven gestures" iced-latte builder from the reference video. Scroll, tap the glass, or use the CTA to pour each layer:
 
 ice → milk → matcha → espresso → tiramisu cream → matcha powder → pistachio crumble → *Your pour, composed.* → *Serving… / enjoy*
